@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm John Joshua Manlangit 👋</h1>
 <p align="center">
-  4th-year BSIT student at Colegio de San Gabriel Arcangel · aiming for IT support / network technician roles<br>
+  4th-year BSIT student at Colegio de San Gabriel Arcangel · on the path to network engineering, starting in IT support / network operations<br>
   I wire networks, build browser-based labs, and put machine learning in the browser.
 </p>
 
