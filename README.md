@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://dnggr.github.io/ManlangitJohnJoshua.github.io/"><img src="https://img.shields.io/badge/Portfolio-visit-00f0ff?style=for-the-badge&labelColor=07070b" alt="Portfolio"></a>
+  <a href="https://dnggr.github.io/"><img src="https://img.shields.io/badge/Portfolio-visit-00f0ff?style=for-the-badge&labelColor=07070b" alt="Portfolio"></a>
   <a href="mailto:manlangitjohnjoshua@gmail.com"><img src="https://img.shields.io/badge/Email-contact-ff2bd6?style=for-the-badge&labelColor=07070b" alt="Email"></a>
 </p>
 
