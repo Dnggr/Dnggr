@@ -11,10 +11,10 @@
 
 ### 🛠 Stack
 
-**Networking:** TCP/IP · Subnetting · VLANs · Static routing · Packet captures · Troubleshooting
-**Code:** TypeScript · JavaScript · Python · C · C++ · C#
-**Frameworks:** Next.js · React · Three.js · TensorFlow.js · MediaPipe · Flutter · Supabase · PostgreSQL
-**Tools:** Linux (Ubuntu) · Git & GitHub · Vercel
+- **Networking:** TCP/IP · Subnetting · VLANs · Static routing · Packet captures · Troubleshooting
+- **Code:** TypeScript · JavaScript · Python · C · C++ · C#
+- **Frameworks:** Next.js · React · Three.js · TensorFlow.js · MediaPipe · Flutter · Supabase · PostgreSQL
+- **Tools:** Linux (Ubuntu) · Git & GitHub · Vercel
 
 ### 🚀 Featured projects
 
