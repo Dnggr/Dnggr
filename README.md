@@ -30,7 +30,7 @@
 | **LockIN** | Offline-first notes, tasks and focus app for Windows, Linux and Android | [download](https://github.com/Dnggr/LockIN/releases/latest) · [code](https://github.com/Dnggr/LockIN) |
 | **Resonance** | Offline Android music player with a 10-band equalizer and live visualizer | [apk](https://github.com/Dnggr/Resonance#install) · [code](https://github.com/Dnggr/Resonance) |
 | **Webnest** | Site for a student web studio that builds websites for local businesses | [live](https://webnest-ph.vercel.app) · [code](https://github.com/Dnggr/Webnest) |
-| **Dragoon** | Web-based multiplayer game | [play](https://dragoon-six.vercel.app) · [code](https://github.com/Dnggr/dragoon) |
+| **Dragoon** | Online multiplayer dragon arena game, played in the browser | [play](https://dragoon-six.vercel.app) · [code](https://github.com/Dnggr/dragoon) |
 | **Chronicle of the Lost Realm** | Pixel-art, text-driven Android RPG where each hero inherits the last one's world | [apk](https://github.com/Dnggr/CHRONICLE-OF-THE-LOST-REALM#download) · [code](https://github.com/Dnggr/CHRONICLE-OF-THE-LOST-REALM) |
 
 ### 🌱 Interests
