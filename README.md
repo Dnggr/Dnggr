@@ -20,12 +20,18 @@
 
 | Project | What it is | Links |
 |---|---|---|
-| **NetLearning** | 100-lesson networking course with a 10-lab network simulator | [live](https://netlearning.vercel.app) · [code](https://github.com/Dnggr/netlearning) |
+| **NetLearning** | 214-lesson networking, Linux and cybersecurity course with an 18-job network simulator | [live](https://netlearning.vercel.app) · [code](https://github.com/Dnggr/netlearning) |
 | **Rulve** | Rubik's cube solver & 3D trainer (Kociemba two-phase, about 20 moves in under 1s) | [live](https://rulve.vercel.app) · [code](https://github.com/Dnggr/rulve) |
-| **LinguaWave** | Capstone ASL learning system; I owned the MediaPipe + TF.js camera-tracking engine | [code](https://github.com/Dnggr/LinguaWave-an-Interactive-Sign-Language-Learning-System-for-Beginners) |
+| **LinguaWave** | Capstone ASL learning system; I owned the MediaPipe + TF.js camera-tracking engine | [live](https://linguawave-2ac.pages.dev) · [code](https://github.com/Dnggr/LinguaWave-an-Interactive-Sign-Language-Learning-System-for-Beginners) |
 | **Build & Break** | 3D PC building & hardware troubleshooting trainer | [live](https://build-and-break-five.vercel.app) · [code](https://github.com/Dnggr/build-and-break) |
 | **PKT → XML** | Decode Cisco Packet Tracer `.pkt` files to XML in the browser | [live](https://pkt-to-xmlpackettracer.vercel.app) · [code](https://github.com/Dnggr/Packet-Tracer-.pkt-to-XML) |
+| **PocketLearn** | Free programming course: 213 lessons and 258 auto-checked labs | [live](https://pocketlearn.vercel.app) · [code](https://github.com/Dnggr/pocketlearn) |
+| **PocketCode** | Code editor for Android phones (via Termux) that runs Python, JS, C, C++, SQL and more | [install](https://github.com/Dnggr/pocketcode#readme) · [code](https://github.com/Dnggr/pocketcode) |
+| **LockIN** | Offline-first notes, tasks and focus app for Windows, Linux and Android | [download](https://github.com/Dnggr/LockIN/releases/latest) · [code](https://github.com/Dnggr/LockIN) |
+| **Resonance** | Offline Android music player with a 10-band equalizer and live visualizer | [apk](https://github.com/Dnggr/Resonance#install) · [code](https://github.com/Dnggr/Resonance) |
+| **Webnest** | Site for a student web studio that builds websites for local businesses | [live](https://webnest-ph.vercel.app) · [code](https://github.com/Dnggr/Webnest) |
 | **Dragoon** | Web-based multiplayer game | [play](https://dragoon-six.vercel.app) · [code](https://github.com/Dnggr/dragoon) |
+| **Chronicle of the Lost Realm** | Pixel-art, text-driven Android RPG where each hero inherits the last one's world | [apk](https://github.com/Dnggr/CHRONICLE-OF-THE-LOST-REALM#download) · [code](https://github.com/Dnggr/CHRONICLE-OF-THE-LOST-REALM) |
 
 ### 🌱 Interests
 
